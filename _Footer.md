@@ -1,0 +1,1 @@
+MIT © Danny de Vries | A boilerplate for building static websites
