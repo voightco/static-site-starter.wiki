@@ -1,0 +1,3 @@
+https://www.webpagetest.org/
+https://developers.google.com/speed/pagespeed/insights/
+https://developers.google.com/web/tools/lighthouse/
