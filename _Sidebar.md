@@ -1,6 +1,6 @@
 * [Introduction](https://github.com/dandevri/static-site-starter/wiki/introduction)
 * [Getting Started](https://github.com/dandevri/static-site-starter/wiki/getting-started)
-* Defaults
+* [Defaults](https://github.com/dandevri/static-site-starter/wiki/defaults)
   * [Stylesheet](https://github.com/dandevri/static-site-starter/wiki/stylesheet)
   * [Typography](https://github.com/dandevri/static-site-starter/wiki/typography)
   * [Images](https://github.com/dandevri/static-site-starter/wiki/images)
