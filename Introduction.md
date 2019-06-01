@@ -1,5 +1,3 @@
-# Introduction
-
 > Opinionated boilerplate that can be used to start a new static site project. JavaScript all the way down.
 
 ## Description

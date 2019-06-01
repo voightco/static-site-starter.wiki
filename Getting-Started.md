@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Prerequisites
 
 Make sure you have [Node.js®]() installed in your machine. For detailed instructions: [Installing Node][install]
@@ -35,6 +33,18 @@ $ npm run dev
 ```
 
 to start the live-reloadzz on a local development server.
+
+## Folders
+
+```
+  |- _data/ < general metadata about the site
+  |- _includes/ < components
+  |- pages/ < pages and templates
+  |- css/ < postcss transforms
+  |- blog/ < posts written in markdown
+  |- package.json < npm scripts
+  |- .[..] < dotfiles for configuration or linting
+```
 
 [nodejs]: https://nodejs.org/en/
 [install]: https://nodejs.org/en/download/package-manager/
