@@ -11,6 +11,15 @@ It tends to be on the [*front-end design side*][fed] from [the great divide][tgd
 
 ## Tech Stack
 
+### Features ✨
+
+* Uses [`11ty`][11ty] as a static site generator which compiles [`nunjucks`][nunjucks] templates
+* Compiles SCSS [(`postcss`)][postcss], minifies [(`cssnano`)][cssnano] & prefixes [(`autoprefixer`)][cssnano]
+* Linting with [`Stylelint`][stylelint] and browser scope [`browserslist`][browserslist]
+* Minifies images using [`imagemin`](imagemin) and several [`plugins`][imagemin-plugins]
+* Easily deployed to [`Netlify`][netlify]
+
+
 ### 11ty - Static Site Generator
 Hand-coding™ is geat for one-pagers but if you need multiple pages, modularity and components based on the [atomic design][atomic-design] methology a static site generator is a must. Jekyll is really popular but Eleventy was created to be a JavaScript alternative to Jekyll. It doesn't need exhaustive `configuration` and works with lots of templating engines.
 
@@ -34,3 +43,13 @@ Progressive enhanced and [inclusive][inclusive-components].
 [css-features]: https://cssdb.org/
 [atomic-design]: http://bradfrost.com/blog/post/atomic-web-design/
 [inclusive-components]: https://inclusive-components.design/
+
+[postcss]: https://postcss.org/
+[cssnano]: https://cssnano.co/
+[nunjucks]: https://mozilla.github.io/nunjucks/
+[autoprefixer]: https://github.com/postcss/autoprefixer
+[stylelint]: https://stylelint.io/
+[browserslist]: https://github.com/browserslist/browserslist
+[netlify]: https://www.netlify.com/
+[imagemin]: https://github.com/imagemin/imagemin
+[imagemin-plugins]: https://web.dev/use-imagemin-to-compress-images#plugins
