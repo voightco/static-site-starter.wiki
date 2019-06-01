@@ -22,7 +22,13 @@ $ git clone https://github.com/dandevri/static-site-starter.git
 $ cd static-site-starter
 ```
 
-3. Then do the
+3. Install project-specific dependencies with:
+
+```shell
+$ npm install
+```
+
+4. Then do the
 
 ```shell
 $ npm run dev
