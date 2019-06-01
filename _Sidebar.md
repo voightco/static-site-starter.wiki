@@ -1,4 +1,4 @@
-* [Introduction](https://github.com/dandevri/static-site-starter/wiki/audits)
+* [Introduction](https://github.com/dandevri/static-site-starter/wiki/introduction)
 * [Getting Started](https://github.com/dandevri/static-site-starter/wiki/getting-started)
 * Defaults
   * [Stylesheet](https://github.com/dandevri/static-site-starter/wiki/stylesheet)
