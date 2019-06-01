@@ -1,10 +1,10 @@
-* [Introduction](/introduction)
-* [Getting Started](/getting-started)
+* [Introduction](https://github.com/dandevri/static-site-starter/wiki/audits)
+* [Getting Started](https://github.com/dandevri/static-site-starter/wiki/getting-started)
 * Defaults
-  * [Stylesheet](/stylesheet)
-  * [Typography](/typography)
-  * [Images](/images)
-  * [Features](/features)
-* [Audits](/audits)
-* [Deploy](/deploy)
+  * [Stylesheet](https://github.com/dandevri/static-site-starter/wiki/stylesheet)
+  * [Typography](https://github.com/dandevri/static-site-starter/wiki/typography)
+  * [Images](https://github.com/dandevri/static-site-starter/wiki/images)
+  * [Features](https://github.com/dandevri/static-site-starter/wiki/features)
+* [Audits](https://github.com/dandevri/static-site-starter/wiki/audits)
+* [Deploy](https://github.com/dandevri/static-site-starter/wiki/deploy)
 
