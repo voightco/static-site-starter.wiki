@@ -1,5 +1,6 @@
-
 ## Audits
+
+[Audits aren't everything](audits), they only highlight opportunities. It just means you’ve laid the groundwork for manual testing. 
 
 ### Speed
 
@@ -45,3 +46,4 @@
 [checker]: https://validator.w3.org/checklink
 [css-validation]: https://jigsaw.w3.org/css-validator/
 [polypane]: https://polypane.rocks/
+[audits]: https://www.matuzo.at/blog/building-the-most-inaccessible-site-possible-with-a-perfect-lighthouse-score/
