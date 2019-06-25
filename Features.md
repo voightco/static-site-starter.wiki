@@ -17,3 +17,4 @@
 - [ ] [prefers-color-scheme](https://css-tricks.com/dark-modes-with-css/) | [Dark Mode](https://stuffandnonsense.co.uk/blog/redesigning-your-product-and-website-for-dark-mode) | [Supporting Dark Mode](https://developer.apple.com/videos/play/wwdc2019/511/)
 - [ ] [Reset CSS](https://necolas.github.io/normalize.css/?ref=frontendchecklist)
 - [ ] [Webmention](https://webmention.io/) | [Webmention.app](https://webmention.app/)
+- [ ] [Lazyload](https://web.dev/use-lazysizes-to-lazyload-images/)
