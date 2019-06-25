@@ -32,6 +32,17 @@
 | [BrowserStack][browserstack] | Browser Testing Made Easy |
 | [PolyPane][polypane] | A browser built from the ground up to create and test websites and apps.  |
 
+- Navigate the navigation using the `tab` key.
+- Tab to see the focus ring around interactive elements.
+- Basic screen reader check. Use the basics of Voice Over (macOS)
+- Check the alt tags of some of the images, you can also check those with voice over.
+- Check the outline of the page; with landmarks in voice over.
+- Color and contrast check.
+
+These audits aren’t everything, it provides a good baseline but the best way still is to test with actual users.
+
+
+
 
 [webpagetest]: https://www.webpagetest.org/
 [pagespeed]: https://developers.google.com/speed/pagespeed/insights/
