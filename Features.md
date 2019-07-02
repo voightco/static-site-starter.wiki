@@ -19,4 +19,4 @@
 - [ ] [Webmention](https://webmention.io/) | [Webmention.app](https://webmention.app/)
 - [ ] [Lazyload](https://web.dev/use-lazysizes-to-lazyload-images/)
 - [ ] [Performance Budget](https://web.dev/fast#set-performance-budgets)
-- [ ] [JavaScript bundle & minify](https://github.com/rollup/rollup) 
+- [ ] [JavaScript bundle](https://github.com/rollup/rollup) | [Minify](https://github.com/terser-js/terser)
