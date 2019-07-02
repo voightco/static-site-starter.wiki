@@ -18,3 +18,4 @@
 - [ ] [Reset CSS](https://necolas.github.io/normalize.css/?ref=frontendchecklist)
 - [ ] [Webmention](https://webmention.io/) | [Webmention.app](https://webmention.app/)
 - [ ] [Lazyload](https://web.dev/use-lazysizes-to-lazyload-images/)
+- [ ] [Performance Budget](https://web.dev/fast#set-performance-budgets)
