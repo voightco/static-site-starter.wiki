@@ -14,7 +14,7 @@
 - [ ] [CSS - Purify](https://github.com/purifycss/purifycss)
 - [ ] [CSS - Critical](https://github.com/addyosmani/critical)
 - [ ] [Responsive Images](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images)
-- [ ] [prefers-color-scheme](https://css-tricks.com/dark-modes-with-css/) | [Dark Mode](https://stuffandnonsense.co.uk/blog/redesigning-your-product-and-website-for-dark-mode) | [Supporting Dark Mode](https://developer.apple.com/videos/play/wwdc2019/511/)
+- [ ] [prefers-color-scheme](https://css-tricks.com/dark-modes-with-css/) | [Dark Mode](https://stuffandnonsense.co.uk/blog/redesigning-your-product-and-website-for-dark-mode) | [Supporting Dark Mode](https://developer.apple.com/videos/play/wwdc2019/511/) | [Hello darkness, my old friend](https://web.dev/prefers-color-scheme/)
 - [ ] [Reset CSS](https://necolas.github.io/normalize.css/?ref=frontendchecklist)
 - [ ] [Webmention](https://webmention.io/) | [Webmention.app](https://webmention.app/)
 - [ ] [Lazyload](https://web.dev/use-lazysizes-to-lazyload-images/)
