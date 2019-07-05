@@ -41,6 +41,8 @@
 
 These audits aren’t everything, it provides a good baseline but the best way still is to test with actual users.
 
+https://a11yproject.com/checklist/
+
 
 
 
