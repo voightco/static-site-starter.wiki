@@ -21,3 +21,4 @@
 - [ ] [Performance Budget](https://web.dev/fast#set-performance-budgets)
 - [ ] [JavaScript bundle](https://github.com/rollup/rollup) | [Minify](https://github.com/terser-js/terser)
 - [ ] [Network Information API](https://web.dev/adaptive-serving-based-on-network-quality/)
+- [ ] [CSS and Network Performance](https://csswizardry.com/2018/11/css-and-network-performance/)
