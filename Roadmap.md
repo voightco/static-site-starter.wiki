@@ -1,6 +1,6 @@
 # Roadmap
 
-> All implemented features are ported over to either a [`defaults`][defaults] page or [`features`][features] subsection.
+> All implemented features are ported over to either a [`defaults`][defaults] page or [`features`][features] subsection. This project uses [SemVer][semver] [`releases`][releases] with small changelogs to keep track of which features are added.
 
 ### CSS Optimization
 - [ ] [CSS and Network Performance](https://csswizardry.com/2018/11/css-and-network-performance/)
@@ -47,3 +47,5 @@
 
 [defaults]: https://github.com/dandevri/static-site-starter/wiki/defaults
 [features]: https://github.com/dandevri/static-site-starter/wiki/features
+[releases]: https://github.com/dandevri/static-site-starter/releases
+[semver]: https://semver.org/
