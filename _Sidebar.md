@@ -6,6 +6,7 @@
   * [Typography](https://github.com/dandevri/static-site-starter/wiki/typography)
   * [Images](https://github.com/dandevri/static-site-starter/wiki/images)
   * [Features](https://github.com/dandevri/static-site-starter/wiki/features)
+* [Roadmap](https://github.com/dandevri/static-site-starter/wiki/roadmap)
 * [Audits](https://github.com/dandevri/static-site-starter/wiki/audits)
 * [Deploy](https://github.com/dandevri/static-site-starter/wiki/deploy)
 
