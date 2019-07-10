@@ -10,6 +10,7 @@
 
 ### Image optimization
 - [ ] [Responsive Images](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images)
+- [ ] [Lazyload](https://web.dev/use-lazysizes-to-lazyload-images/)
 
 ### Prefers Reduced Motion
 - [ ] [Prefers Reduced Motion - Picture Element](http://bradfrost.com/blog/post/reducing-motion-with-the-picture-element/)
@@ -36,7 +37,6 @@
 
 ### JS Bundling
 
-- [ ] [Lazyload](https://web.dev/use-lazysizes-to-lazyload-images/)
 - [ ] [Performance Budget](https://web.dev/fast#set-performance-budgets)
 - [ ] [JavaScript bundle](https://github.com/rollup/rollup) | [Minify](https://github.com/terser-js/terser)
 
