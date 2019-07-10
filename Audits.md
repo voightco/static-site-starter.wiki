@@ -1,6 +1,6 @@
 ## Audits
 
-[Audits aren't everything](audits), they only highlight opportunities. It just means you’ve laid the groundwork for manual testing. 
+[Audits aren't everything](audits), they only highlight opportunities. It just means you’ve laid the groundwork for manual testing. These audits aren’t everything, it provides a good baseline but the best way still is to test with actual users.
 
 ### Speed
 
@@ -25,12 +25,14 @@
 | [Web Dev Measure][webdev] | Get tips to improve your user experience |
 | [Axe][axe] | Accessibility for Development Teams |
 | [a11y.css][a11y] | CSS file intends to warn developers about possible risks and mistakes that exist in HTML code |
+| [a11y Project][a11y-checklist] | Determine how accessible your site is |
 
 ### Compatibility
 | Audit | Description|
 | -----------                |------------------------------------------------------------------------ |
 | [BrowserStack][browserstack] | Browser Testing Made Easy |
 | [PolyPane][polypane] | A browser built from the ground up to create and test websites and apps.  |
+| [Sizzy][sizzy] | The browser made for responsive design  |
 
 - Navigate the navigation using the `tab` key.
 - Tab to see the focus ring around interactive elements.
@@ -38,13 +40,6 @@
 - Check the alt tags of some of the images, you can also check those with voice over.
 - Check the outline of the page; with landmarks in voice over.
 - Color and contrast check.
-
-These audits aren’t everything, it provides a good baseline but the best way still is to test with actual users.
-
-https://a11yproject.com/checklist/
-
-
-
 
 [webpagetest]: https://www.webpagetest.org/
 [pagespeed]: https://developers.google.com/speed/pagespeed/insights/
@@ -59,4 +54,6 @@ https://a11yproject.com/checklist/
 [checker]: https://validator.w3.org/checklink
 [css-validation]: https://jigsaw.w3.org/css-validator/
 [polypane]: https://polypane.rocks/
+[Sizzy]: https://sizzy.co/
+[a11y-checklist]: https://a11yproject.com/checklist/
 [audits]: https://www.matuzo.at/blog/building-the-most-inaccessible-site-possible-with-a-perfect-lighthouse-score/
