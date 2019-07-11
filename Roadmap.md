@@ -12,11 +12,6 @@
 - [ ] [Responsive Images](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images)
 - [ ] [Lazyload](https://web.dev/use-lazysizes-to-lazyload-images/)
 
-### Prefers Reduced Motion
-- [ ] [Prefers Reduced Motion - Picture Element](http://bradfrost.com/blog/post/reducing-motion-with-the-picture-element/)
-- [ ] [Prefers Reduced Motion - Animation](https://css-tricks.com/revisiting-prefers-reduced-motion-the-reduced-motion-media-query/)
-- [ ] [Prefers Reduced Motion - Take Two](https://css-tricks.com/reduced-motion-picture-technique-take-two/)
-
 ### Page navigation
 - [ ] [rel="prefetch"](https://dev.to/addyosmani/speed-up-next-page-navigations-with-prefetching-4285)
 - [ ] [rel="noopener"](https://mathiasbynens.github.io/rel-noopener/)
