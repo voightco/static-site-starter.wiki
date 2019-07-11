@@ -41,6 +41,8 @@
 - Check the outline of the page; with landmarks in voice over.
 - Color and contrast check.
 
+https://polypane.rocks/blog/responsive-design-ground-rules/
+
 [webpagetest]: https://www.webpagetest.org/
 [pagespeed]: https://developers.google.com/speed/pagespeed/insights/
 [lighthouse]: https://developers.google.com/web/tools/lighthouse/
