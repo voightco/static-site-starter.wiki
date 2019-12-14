@@ -44,6 +44,9 @@
 https://whocanuse.com/
 https://leonardocolor.io/
 
+https://tenon.io/
+https://khan.github.io/tota11y/
+
 
 - Navigate the navigation using the `tab` key.
 - Tab to see the focus ring around interactive elements.
