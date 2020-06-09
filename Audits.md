@@ -59,6 +59,8 @@ https://polypane.rocks/blog/responsive-design-ground-rules/
 
 https://css-tricks.com/automated-and-guided-accessibility-audits-with-axe-pro/
 
+https://blog.simpleanalytics.com/practical-privacy-tips-for-your-business
+
 [webpagetest]: https://www.webpagetest.org/
 [pagespeed]: https://developers.google.com/speed/pagespeed/insights/
 [lighthouse]: https://developers.google.com/web/tools/lighthouse/
