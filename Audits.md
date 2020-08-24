@@ -23,9 +23,17 @@
 | [W3C Link checker][checker] | This Link Checker looks for issues in links |
 | [W3C CSS validator][css-validation] | Check Cascading Style Sheets (CSS) |
 | [Web Dev Measure][webdev] | Get tips to improve your user experience |
+
+
+### A11Y
+| Audit | Description|
+| -----------                |------------------------------------------------------------------------ |
 | [Axe][axe] | Accessibility for Development Teams |
 | [a11y.css][a11y] | CSS file intends to warn developers about possible risks and mistakes that exist in HTML code |
 | [a11y Project][a11y-checklist] | Determine how accessible your site is |
+| [Who can use?][whocan] | Who can use this color combination? |
+| [Tenon][tenon] | Tenon's tools, testing and training fix accessibility for your entire organisation. |
+| [Tota11y][tota11y] | an accessibility visualization toolkit  |
 
 ### Compatibility
 | Audit | Description|
@@ -40,26 +48,10 @@
 | [Project Wallance][wallace] | Analyze your CSS and keep track of changes in complexity and branding. |
 | [CSS Stats][stats] | Analytics and visualizations for your stylesheets. |
 
-### Contrast
-https://whocanuse.com/
-https://leonardocolor.io/
-
-https://tenon.io/
-https://khan.github.io/tota11y/
-
-
-- Navigate the navigation using the `tab` key.
-- Tab to see the focus ring around interactive elements.
-- Basic screen reader check. Use the basics of Voice Over (macOS)
-- Check the alt tags of some of the images, you can also check those with voice over.
-- Check the outline of the page; with landmarks in voice over.
-- Color and contrast check.
-
-https://polypane.rocks/blog/responsive-design-ground-rules/
-
-https://css-tricks.com/automated-and-guided-accessibility-audits-with-axe-pro/
-
-https://blog.simpleanalytics.com/practical-privacy-tips-for-your-business
+### Privacy
+| Audit | Description|
+| -----------|------------------------------------------------------------------------ |
+| [Simple Analytics][simple] | Practical privacy tips for your business |
 
 [webpagetest]: https://www.webpagetest.org/
 [pagespeed]: https://developers.google.com/speed/pagespeed/insights/
@@ -73,9 +65,13 @@ https://blog.simpleanalytics.com/practical-privacy-tips-for-your-business
 [validation]: https://validator.w3.org/
 [checker]: https://validator.w3.org/checklink
 [css-validation]: https://jigsaw.w3.org/css-validator/
-[polypane]: https://polypane.rocks/
+[polypane]: https://polypane.rocks/blog/responsive-design-ground-rules/
 [Sizzy]: https://sizzy.co/
 [a11y-checklist]: https://a11yproject.com/checklist/
 [audits]: https://www.matuzo.at/blog/building-the-most-inaccessible-site-possible-with-a-perfect-lighthouse-score/
 [wallace]: https://www.projectwallace.com/
 [stats]: https://cssstats.com/
+[simple]: https://blog.simpleanalytics.com/practical-privacy-tips-for-your-business
+[tenon]: https://tenon.io/
+[tota11y]: https://khan.github.io/tota11y/ 
+[whocan]: https://whocanuse.com/
