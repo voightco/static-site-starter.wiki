@@ -53,6 +53,12 @@
 | -----------|------------------------------------------------------------------------ |
 | [Simple Analytics][simple] | Practical privacy tips for your business |
 
+### SEO
+| Audit | Description|
+| -----------|------------------------------------------------------------------------ |
+| [Metatags][meta] | With Meta Tags you can edit and experiment with your content then preview how your webpage |
+
+
 [webpagetest]: https://www.webpagetest.org/
 [pagespeed]: https://developers.google.com/speed/pagespeed/insights/
 [lighthouse]: https://developers.google.com/web/tools/lighthouse/
@@ -75,3 +81,4 @@
 [tenon]: https://tenon.io/
 [tota11y]: https://khan.github.io/tota11y/ 
 [whocan]: https://whocanuse.com/
+[meta]: https://metatags.io/
