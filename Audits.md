@@ -52,6 +52,7 @@
 | Audit | Description|
 | -----------|------------------------------------------------------------------------ |
 | [Simple Analytics][simple] | Practical privacy tips for your business |
+| https://themarkup.org/blacklight/| |
 
 ### SEO
 | Audit | Description|
